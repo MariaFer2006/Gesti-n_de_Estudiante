@@ -11,7 +11,7 @@ Sistema web para la gestión de estudiantes desarrollado con Java Servlets y JSP
 ## Características Técnicas
 
 - ✅ **Servlets Java** para el controlador
-- ✅ **JSP** para las vistas  
+- ✅ **JSP** para las vistas
 - ✅ **Métodos GET y POST** implementados
 - ✅ **Formularios HTML** con validación
 - ✅ **Patrón MVC** aplicado
@@ -19,14 +19,53 @@ Sistema web para la gestión de estudiantes desarrollado con Java Servlets y JSP
 - ✅ **Diseño responsive**
 - ✅ **Validaciones del lado cliente y servidor**
 
-## Instalación
+## Funcionalidades
 
-1. Compilar: mvn clean compile
-2. Empaquetar: mvn package  
-3. Desplegar en Tomcat
-4. Acceder: http://localhost:8080/gestion-estudiantes
+### 1. Gestión de Estudiantes
+- Registro de nuevos estudiantes
+- Visualización de lista completa
+- Edición de información existente
+- Eliminación de registros
+- Validación de datos
 
-## Autor
-[Tu Nombre] - Aprendiz SENA  
-Ficha: 220501096  
-Evidencia: AA2-EV02
+### 2. Interfaz de Usuario
+- Navegación intuitiva
+- Formularios responsivos
+- Tablas interactivas
+- Confirmaciones de acciones
+- Mensajes de estado
+
+## Estructura Técnica
+
+### Servlets Implementados
+
+#### EstudianteServlet.java
+- **doGet()**: Maneja solicitudes de visualización y navegación
+- **doPost()**: Procesa envío de formularios
+- Acciones: nuevo, editar, eliminar, listar
+
+#### ListarEstudiantesServlet.java
+- Servlet específico para listado
+- Optimizado para consultas de solo lectura
+
+### JSP Desarrolladas
+
+1. **index.jsp** - Página principal
+2. **formulario.jsp** - Registro/edición
+3. **listar.jsp** - Lista de estudiantes
+4. **resultado.jsp** - Confirmación de operaciones
+
+## Instalación y Configuración
+
+### Prerrequisitos
+- Java JDK 11 o superior
+- Apache Tomcat 9.0+
+- Maven 3.6+
+- IDE (Eclipse, IntelliJ IDEA, NetBeans)
+
+### Pasos de Instalación
+
+1. **Clonar el repositorio**
+```bash
+git clone [https://github.com/MariaFer2006/Gesti-n_de_Estudiante]
+cd gestion-estudiantes

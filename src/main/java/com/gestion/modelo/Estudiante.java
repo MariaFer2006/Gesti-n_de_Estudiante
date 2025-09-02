@@ -1,4 +1,4 @@
-﻿package com.gestion.modelo;
+package com.gestion.modelo;
 
 import java.io.Serializable;
 
